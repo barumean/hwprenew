@@ -5,10 +5,10 @@
 사용법
   1) 더블클릭 실행 → 작업창(GUI)이 열립니다.
      파일을 선택하고 [서식 설정]을 확인한 뒤 [정리 시작]을 누릅니다.
-  2) python 표정리.py 문서1.hwp 문서2.hwpx 폴더 ...
+  2) python \"program/표정리.py\" 문서1.hwp 문서2.hwpx 폴더 ...
      → 나열한 파일과 폴더(바로 아래의 .hwp/.hwpx)를 일괄 처리합니다.
        탐색기에서 파일들을 표정리.py 아이콘 위로 끌어다 놓아도 됩니다.
-  3) python 표정리.py --보기 문서.hwp
+  3) python \"program/표정리.py\" --보기 문서.hwp
      → 한글 창을 띄운 채 실행합니다. 처리가 멈출 때 어떤 대화상자
        (보안 승인, 암호 입력, 문서 복구 등)가 떠 있는지 확인하는 진단용.
 
@@ -2658,7 +2658,7 @@ def process(src: Path, visible: bool = False, style_mapping=None,
                 f"표 {failed}개를 모두 정리하지 못했습니다 — 문서를 저장하지 않았습니다.\n"
                 f"  현재 상태: {cell_entry_diagnosis(hwp)}\n"
                 "  이 문서가 다른 한글 창에서 열려 있으면 닫고 다시 실행해 주세요.\n"
-                "  계속 같은 증상이면 python 표정리.py --보기 문서.hwp 로 실행해\n"
+                "  계속 같은 증상이면 python \"program/표정리.py\" --보기 문서.hwp 로 실행해\n"
                 "  한글 화면에서 어떤 상태인지 확인해 주세요.")
 
         # 개체 공통 속성 정리: 사진 번호종류·너비 + 글자처럼 취급(표/그림)
@@ -4125,7 +4125,7 @@ def run_workwindow() -> None:
     """작업창(GUI)을 띄운다. tkinter가 없으면 명령줄 사용을 안내한다."""
     if not _TK_OK:
         print("GUI(작업창)를 사용할 수 없습니다(tkinter 미설치).\n"
-              "  명령줄로 파일을 지정해 실행하세요:  python 표정리.py 문서.hwp")
+              "  명령줄로 파일을 지정해 실행하세요:  python \"program/표정리.py\" 문서.hwp")
         return
     here = Path(__file__).resolve()
     WorkWindow(here, here.parent / "서식규칙.yaml").mainloop()

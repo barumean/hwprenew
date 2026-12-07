@@ -13,12 +13,9 @@ qwen
 
 사용할 기준·대상 파일은 직접 지정합니다. `/hwp-style-matching`으로 시작하면 Qwen이 분석 자료와 검토용 매핑을 작성합니다. GUI를 여는 명령은 `python "program/표정리.py"`입니다.
 
-## 기존 YAML 방식
-
-`python "표정리.py"`로 기존 작업창을 엽니다. 이 방식은 루트의 `서식규칙.yaml`을 사용해 표 안 글자 서식, 표 위치, 표·그림틀 캡션을 적용합니다. 표준 스타일 불러오기와 테스트 방법은 워크스루에 정리했습니다. [기존 YAML 방식](참고/walkthrough.md#기존-yaml-방식)
-
 ## 프로젝트 문서
 
 - [시스템 구조 계획서](참고/Qwen_HWP_시스템_구조_계획서.md)
 - [프로그램 실행과 처리 흐름](참고/walkthrough.md)
 - [한글 서식 판단 지침](AI_서식판단지침.md)
+- [기존 YAML 방식 보관 브랜치](https://github.com/barumean/hwprenew/tree/legacy-yaml)
